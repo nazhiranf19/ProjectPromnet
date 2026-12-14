@@ -1,5 +1,4 @@
-
-@extends('layouts.app')
+@extends('layouts.login')
 
 @section('title', 'Login | SIMFONI TA')
 
@@ -708,7 +707,14 @@
 
         sessionStorage.setItem('simfoniRole', role);
 
-        window.location.href = '/dashboard';
+        const dashboardRoutes = {
+            mahasiswa: '/mahasiswa/dashboard',
+            dosen: '/dosen/dashboard',
+            admin: '/admin/dashboard',
+            guest: '/guest/dashboard'
+        };
+
+window.location.href = dashboardRoutes[role] || '/mahasiswa/dashboard';
     });
 </script>
 

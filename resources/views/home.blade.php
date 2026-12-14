@@ -95,7 +95,7 @@
                     </div>
 
                     <div class="preview-greeting">
-                        <span>Selamat datang kembali!</span>
+                        <span>Selamat datang!</span>
                         <h3>Perjalanan Skripsimu</h3>
                     </div>
 
